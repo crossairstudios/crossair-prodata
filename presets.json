@@ -84,18 +84,6 @@
     "game": "CS2"
   },
   {
-    "name": "insani",
-    "imageUrl": "https://d81gju9fq33lb.cloudfront.net/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ2Ijo0LCJjcm9zc2hhaXJDb2RlIjoiQ1NEbkVtekcybm51c1hoMlB6Yk52TDh1VzZuM3hSR0RpMmRNY0JzR3BKeUxuUiIsIndpZHRoIjoxMjgsImhlaWdodCI6MTI4fQ.h-_GpVl1d4nOgc4ZybL6EDvhhfePII5Y-Yw0LZMnr-E",
-    "code": "CSDnEmzG2nnusXh2PzbNvL8uW6n3xRGDi2dMcBsGpJyLnR",
-    "game": "CS2"
-  },
-  {
-    "name": "blameF",
-    "imageUrl": "https://d81gju9fq33lb.cloudfront.net/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ2Ijo0LCJjcm9zc2hhaXJDb2RlIjoiQ1Nmc1BCdXpEdnJzREVQUGNma3J1aTJpUlJRc0E0NHRrYndEV2JlaUxaS0doRiIsIndpZHRoIjoxMjgsImhlaWdodCI6MTI4fQ.2FrWykpmuvrayGx3vo7M0gMtvEeT2yjUQefJiMoE4MU",
-    "code": "CSfsPBuzDvrsDEPPcfkrui2iRRQsA44tkbwDWbeiLZKGhF",
-    "game": "CS2"
-  },
-  {
     "name": "flameZ",
     "imageUrl": "https://d81gju9fq33lb.cloudfront.net/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ2Ijo0LCJjcm9zc2hhaXJDb2RlIjoiQ1NDVFdKU1Z5ZEw5ZWNKMjkyQUZOdU5kN3RqNHFmSlREelYzNGlRcXJ5Q2poaiIsIndpZHRoIjoxMjgsImhlaWdodCI6MTI4fQ.QZ_GUOai13pa9iEMAQScSGi7qTm3qLmHbeieGJzawfA",
     "code": "CSCTWJSVydL9ecJ292AFNuNd7tj4qfJTDzV34iQqryCjhj",
@@ -597,6 +585,18 @@
     "name": "Moseyuh",
     "imageUrl": "https://d81gju9fq33lb.cloudfront.net/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ2Ijo0LCJjcm9zc2hhaXJDb2RlIjoiQ1M4SlplTjU5VjdQYkxwTFhWVXMyR1Y0WmtYVE5SZnhkR0Y2ZFhzZnh0cXB6QSIsIndpZHRoIjoxMjgsImhlaWdodCI6MTI4fQ.rP20xp3qj8df33XFROiegpcSRFdnqHdI6d7ATqOE_EE",
     "code": "CS8JZeN59V7PbLpLXVUs2GV4ZkXTNRfxdGF6dXsfxtqpzA",
+    "game": "CS2"
+  },
+  {
+    "name": "Mercury",
+    "imageUrl": "https://d81gju9fq33lb.cloudfront.net/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ2Ijo0LCJjcm9zc2hhaXJDb2RlIjoiQ1NtaW04U1pqU2I1M2M2a1hkd0RxVUFkYXV0dVZ2NHNNUlJkb25HOE8yTG1CWiIsIndpZHRoIjoxMjgsImhlaWdodCI6MTI4fQ.s2BCmXPvlRLOWi8cAMF3vZob-zEHVZNpciGeYIU4_QQ",
+    "code": "CSmim8SZjSb53c6kXdwDqUAdautuVv4sMRRdonG8O2LmBZ",
+    "game": "CS2"
+  },
+  {
+    "name": "insani",
+    "imageUrl": "https://d81gju9fq33lb.cloudfront.net/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ2Ijo0LCJjcm9zc2hhaXJDb2RlIjoiQ1NEbkVtekcybm51c1hoMlB6Yk52TDh1VzZuM3hSR0RpMmRNY0JzR3BKeUxuUiIsIndpZHRoIjoxMjgsImhlaWdodCI6MTI4fQ.h-_GpVl1d4nOgc4ZybL6EDvhhfePII5Y-Yw0LZMnr-E",
+    "code": "CSDnEmzG2nnusXh2PzbNvL8uW6n3xRGDi2dMcBsGpJyLnR",
     "game": "CS2"
   }
 ]
